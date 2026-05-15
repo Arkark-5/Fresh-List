@@ -1,0 +1,6 @@
+{
+  "name": "FreshList",
+  "description": "A minimalist, mobile-responsive grocery list app with real-time cloud synchronization, family sharing, and one-handed use optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
